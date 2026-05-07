@@ -8,8 +8,8 @@ export const PERSONAL = {
   phone: '+92 333 8447132',
   location: 'Islamabad, Pakistan',
   locationLink: 'https://maps.google.com/?q=Islamabad,Pakistan',
-  github: 'https://github.com/AbdullahJavaid',
-  linkedin: 'https://linkedin.com/in/abdullahjavaid',
+  github: 'https://github.com/abdullah7834',
+  linkedin: 'https://www.linkedin.com/in/abdullah-javaid-8b7475363/',
   resume: '/Abdullah-Javaid-Resume.pdf',
   tagline:
     'I build full-stack web apps and intelligent automation systems that quietly delete the manual grind — from recruitment portals and visa-tracking dashboards to ERP accounting pipelines and AI-driven document workflows.',
